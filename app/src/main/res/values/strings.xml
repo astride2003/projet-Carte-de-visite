@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Carte de visite</string>
+    <string name="non_complet_text">N\'DOUFFOU WLOHOUN A. J</string>
+    <string name="numéro_text">07 99 10 25 64</string>
+    <string name="partage_text">\@ndouffou_julie</string>
+    <string name="Email_text">ndouffoujulie580@gmail.com</string>
+    <string name="Profession_text">Développeur Android</string>
+</resources>
